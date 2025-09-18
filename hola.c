@@ -2,5 +2,5 @@
 
 int main()
 {
-  puts("Hola mundo");
+  puts("Hola Europa");
 }
