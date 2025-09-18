@@ -5,5 +5,5 @@ void f() {}
 int main()
 {
   f();
-  puts("Hola Espana");
+  puts("Hola Espanha");
 }
